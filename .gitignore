@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js
+/.next/
+/out/
+
+# Production
+/build
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# SQLite database & local uploads (wajib di luar public/ dan tidak di-commit)
+data/
+/data/
+
+# Logs & Debug
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# OS
+.DS_Store
+Thumbs.db
